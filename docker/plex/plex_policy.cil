@@ -1,0 +1,3 @@
+(block plex_policy
+    (blockinherit container)
+)

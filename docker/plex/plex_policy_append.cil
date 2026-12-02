@@ -1,0 +1,16 @@
+
+
+;============= container_t ==============
+(allow container_t user_home_t (file (open read lock write)))
+
+;============= plex_policy.process ==============
+(allow plex_policy.process container_var_lib_t (file (open unlink ioctl create write)))
+(allow plex_policy.process ephemeral_port_t (tcp_socket (name_connect)))
+(allow plex_policy.process mail_port_t (tcp_socket (name_bind)))
+(allow plex_policy.process node_t (tcp_socket (node_bind)))
+(allow plex_policy.process node_t (udp_socket (node_bind)))
+(allow plex_policy.process self (tcp_socket (listen)))
+(allow plex_policy.process ssdp_port_t (udp_socket (name_bind)))
+(allow plex_policy.process unreserved_port_t (tcp_socket (name_bind name_connect)))
+(allow plex_policy.process unreserved_port_t (udp_socket (name_bind)))
+(allow plex_policy.process usr_t (dir (watch)))

@@ -1,1 +1,0 @@
-FROM gotson/komga:1.23.6

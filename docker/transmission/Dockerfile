@@ -1,1 +1,1 @@
-FROM lscr.io/linuxserver/transmission:4.1.3-r0-ls362
+FROM lscr.io/linuxserver/transmission:4.1.4-r0-ls372

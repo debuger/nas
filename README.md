@@ -17,6 +17,25 @@ Configure plex transcoder to use folder `/transcode` as temporary.
 Need to confirure HA to accept reverse proxy. [link](https://www.home-assistant.io/integrations/http) [link](https://community.home-assistant.io/t/reverse-proxy-using-nginx/196954)
 with trusted IP of runing docker network
 
+SELinux
+----
+
+Prerequisite
+-----
+[Udica](https://github.com/containers/udica) installed on host machine
+
+
+Configure
+-----
+Docker compose already included `security_opt` for each service. To create selinux policies just run 
+```
+semodule -i <service>_policy.cil <service>_policy_append.cil /usr/share/udica/templates/{base_container.cil,net_container.cil}
+```
+
+ security_opt:
+      - label=type:plex_policy.process
+
+
 Services inclueded
 ----
 * [plex](https://plex.tv/)
@@ -31,7 +50,7 @@ Services inclueded
 * [transmission](https://transmissionbt.com/)
 * [proftp](http://www.proftpd.org/)
 * ~~[home assistant](https://home-assistant.io)~~
-* [komga](https://komga.org/)
+<!-- * [komga](https://komga.org/) -->
 * [ollama](https://ollama.com/)
 * [openwebui](https://docs.openwebui.com/)
 * ~~[minecraft](https://www.minecraft.net/)~~
@@ -108,7 +127,7 @@ Docker images used:
 * [transmission](https://hub.docker.com/r/linuxserver/transmission)
 * ~~[home assistant](https://hub.docker.com/r/homeassistant/home-assistant)~~
 * [certbot](https://hub.docker.com/r/certbot/certbot)
-* [komga](https://hub.docker.com/r/gotson/komga)
+<!-- * [komga](https://hub.docker.com/r/gotson/komga) -->
 * [ollama](https://hub.docker.com/r/ollama/ollama)
 * [alpine v3.23](https://hub.docker.com/_/alpine)
 * ~~[minecraft](https://github.com/itzg/docker-minecraft-server?tab=readme-ov-file)~~

@@ -1,0 +1,3 @@
+(block proftp_policy
+    (blockinherit container)
+)

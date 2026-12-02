@@ -1,1 +1,1 @@
-FROM nextcloud:23.0.12-fpm-alpine
+FROM nextcloud:35.0.3-fpm-alpine
