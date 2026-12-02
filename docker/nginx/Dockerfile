@@ -1,4 +1,4 @@
-FROM nginx:1.30.3-alpine3.23
+FROM nginx:1.30.8-alpine3.24
 
 ENV C_UID ${CUSTOM_UID:-1}
 ENV C_GID ${CUSTOM_GID:-1}

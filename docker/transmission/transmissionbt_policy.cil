@@ -1,0 +1,3 @@
+(block transmissionbt_policy
+    (blockinherit container)
+)

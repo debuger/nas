@@ -1,0 +1,3 @@
+(block xteve_policy
+    (blockinherit container)
+)

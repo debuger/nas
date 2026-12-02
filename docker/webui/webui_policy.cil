@@ -1,0 +1,3 @@
+(block webui_policy
+    (blockinherit container)
+)

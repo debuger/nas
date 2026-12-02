@@ -1,0 +1,3 @@
+(block calibre-web_policy
+    (blockinherit container)
+)

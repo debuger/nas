@@ -1,1 +1,1 @@
-FROM ghcr.io/home-assistant/home-assistant:2025.12.1
+FROM ghcr.io/home-assistant/home-assistant:2026.11.3

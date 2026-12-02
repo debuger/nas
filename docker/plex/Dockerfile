@@ -1,1 +1,1 @@
-FROM lscr.io/linuxserver/plex:1.43.4.10903-e5521bd8c-ls324
+FROM lscr.io/linuxserver/plex:1.43.6.11212-fa660d0cd-ls336

@@ -1,0 +1,3 @@
+(block php_policy
+    (blockinherit container)
+)
