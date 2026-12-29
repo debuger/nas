@@ -72,14 +72,14 @@ services:
     restart: unless-stopped
     depends_on:
        - calibre-web
-       - nextcloud
+#       - nextcloud
        - php
        - plex
        - hlsproxy
        - xteve
        - transmissionbt
        - ollama
-       - n8n-main
+#       - n8n-main
     logging: *glog
     networks:
        - nas
@@ -249,7 +249,7 @@ services:
     networks:
       - nas
     security_opt:
-      - label=type:transmissionbt_policy.process
+      - label=type:transmission_policy.process
   proftp:
     build:
       context: ${PWD}/docker/proftpd

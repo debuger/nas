@@ -1,0 +1,6 @@
+
+
+;============= mariadb_policy.process ==============
+(allow mariadb_policy.process mysqld_port_t (tcp_socket (name_bind)))
+(allow mariadb_policy.process node_t (tcp_socket (node_bind)))
+(allow mariadb_policy.process self (tcp_socket (listen)))

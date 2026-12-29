@@ -29,7 +29,7 @@ Configure
 -----
 Docker compose already included `security_opt` for each service. To create selinux policies just run 
 ```
-semodule -i <service>_policy.cil <service>_policy_append.cil /usr/share/udica/templates/{base_container.cil,net_container.cil}
+sudo semodule -i <service>_policy.cil [<service>_policy_append.cil] /usr/share/udica/templates/{base_container.cil,net_container.cil}
 ```
 
  security_opt:

@@ -1,0 +1,10 @@
+
+
+;============= ollama_policy.process ==============
+(allow ollama_policy.process http_port_t (tcp_socket (name_connect)))
+(allow ollama_policy.process node_t (tcp_socket (node_bind)))
+(allow ollama_policy.process self (tcp_socket (listen)))
+(allow ollama_policy.process unreserved_port_t (tcp_socket (name_bind)))
+(allow ollama_policy.process user_home_t (dir (add_name remove_name write)))
+(allow ollama_policy.process user_home_t (file (unlink open rename create write read)))
+(allow ollama_policy.process usr_t (dir (rmdir create add_name remove_name write)))

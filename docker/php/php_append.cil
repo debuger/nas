@@ -1,0 +1,12 @@
+
+
+;============= php_policy.process ==============
+(allow php_policy.process proc_t (filesystem (associate)))
+
+;!!!! This avc is allowed in the current policy
+(allow php_policy.process user_home_t (dir (remove_name write)))
+(allow php_policy.process user_home_t (dir (add_name)))
+
+;!!!! This avc is allowed in the current policy
+(allow php_policy.process user_home_t (sock_file (unlink)))
+(allow php_policy.process user_home_t (sock_file (create)))

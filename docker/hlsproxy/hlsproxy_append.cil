@@ -1,0 +1,9 @@
+
+
+;============= hlsproxy_policy.process ==============
+(allow hlsproxy_policy.process http_port_t (tcp_socket (name_connect)))
+(allow hlsproxy_policy.process node_t (tcp_socket (node_bind)))
+(allow hlsproxy_policy.process node_t (udp_socket (node_bind)))
+(allow hlsproxy_policy.process self (tcp_socket (listen)))
+(allow hlsproxy_policy.process unreserved_port_t (tcp_socket (name_bind)))
+(allow hlsproxy_policy.process user_home_t (file (open read)))

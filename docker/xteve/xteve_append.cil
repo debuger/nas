@@ -1,0 +1,11 @@
+
+
+;============= xteve_policy.process ==============
+(allow xteve_policy.process http_port_t (tcp_socket (name_connect)))
+(allow xteve_policy.process node_t (tcp_socket (node_bind)))
+(allow xteve_policy.process node_t (udp_socket (node_bind)))
+(allow xteve_policy.process self (tcp_socket (listen)))
+(allow xteve_policy.process ssdp_port_t (udp_socket (name_bind)))
+(allow xteve_policy.process unreserved_port_t (tcp_socket (name_connect)))
+(allow xteve_policy.process user_home_t (dir (write remove_name add_name)))
+(allow xteve_policy.process user_home_t (file (read create unlink write open)))
