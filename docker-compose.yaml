@@ -401,6 +401,24 @@ services:
     restart: unless-stopped
     networks:
       - nas
+  komga:
+    build:
+      context:  ${PWD}/docker/komga
+      dockerfile: ${PWD}/docker/komga/Dockerfile
+    container_name: komga
+    volumes:
+      - komga:/config
+      - comics:/data
+      - log:/config/logs/
+    user: ${CUSTOM_UID}:${CUSTOM_GID}
+    environment:
+      - TZ=${TZ}
+    env_file:
+      - .env
+    restart: unless-stopped
+    logging: *glog
+    networks:
+      - nas
 networks:
   nas:
     name: nas
