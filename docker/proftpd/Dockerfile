@@ -40,7 +40,7 @@ RUN set -x \
     && sleep 1 \
     && cd /usr/local/proftpd \
     && sed -i 's/__mempcpy/mempcpy/g' lib/pr_fnmatch.c \
-    && ./configure \
+    && ./configure CFLAGS="-O2 -std=gnu17" \
     && make \
     && cd /usr/local/proftpd && make install \
     && make clean \

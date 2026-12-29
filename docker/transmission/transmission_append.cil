@@ -1,0 +1,23 @@
+
+
+;============= transmission_policy.process ==============
+(allow transmission_policy.process ephemeral_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process hplip_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process http_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process jboss_management_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process node_t (tcp_socket (node_bind)))
+(allow transmission_policy.process node_t (udp_socket (node_bind)))
+(allow transmission_policy.process self (tcp_socket (listen)))
+(allow transmission_policy.process tor_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process unreserved_port_t (tcp_socket (name_bind name_connect)))
+(allow transmission_policy.process unreserved_port_t (udp_socket (name_bind)))
+(allow transmission_policy.process vnc_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process hi_reserved_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process unreserved_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process virt_migration_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process l2tp_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process pki_ra_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process virt_migration_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process hi_reserved_port_t (tcp_socket (name_connect)))
+(allow transmission_policy.process virt_migration_port_t (tcp_socket (name_connect)))
+

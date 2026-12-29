@@ -1,0 +1,7 @@
+
+;============= calibre_policy.process ==============
+(allow calibre_policy.process http_port_t (tcp_socket (name_connect)))
+(allow calibre_policy.process node_t (tcp_socket (node_bind)))
+(allow calibre_policy.process self (tcp_socket (listen)))
+(allow calibre_policy.process us_cli_port_t (tcp_socket (name_bind name_connect)))
+(allow calibre_policy.process usr_t (file (write)))

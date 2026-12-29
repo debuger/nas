@@ -1,0 +1,14 @@
+
+
+;============= nginx_policy.process ==============
+(allow nginx_policy.process user_home_t (file (append)))
+
+(allow nginx_policy.process node_t (tcp_socket (node_bind)))
+(allow nginx_policy.process node_t (udp_socket (node_bind)))
+(allow nginx_policy.process proc_t (filesystem (associate)))
+(allow nginx_policy.process self (tcp_socket (listen)))
+(allow nginx_policy.process unreserved_port_t (tcp_socket (name_bind name_connect)))
+(allow nginx_policy.process user_home_t (file (append)))
+(allow nginx_policy.process user_home_t (file (read open)))
+(allow nginx_policy.process user_home_t (lnk_file (read)))
+

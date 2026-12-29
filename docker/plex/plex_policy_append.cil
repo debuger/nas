@@ -14,3 +14,5 @@
 (allow plex_policy.process unreserved_port_t (tcp_socket (name_bind name_connect)))
 (allow plex_policy.process unreserved_port_t (udp_socket (name_bind)))
 (allow plex_policy.process usr_t (dir (watch)))
+(allow plex_policy.process http_port_t (tcp_socket (name_connect)))
+
