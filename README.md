@@ -50,7 +50,7 @@ Services inclueded
 * [transmission](https://transmissionbt.com/)
 * [proftp](http://www.proftpd.org/)
 * ~~[home assistant](https://home-assistant.io)~~
-<!-- * [komga](https://komga.org/) -->
+* [komga](https://komga.org/)
 * [ollama](https://ollama.com/)
 * [openwebui](https://docs.openwebui.com/)
 * ~~[minecraft](https://www.minecraft.net/)~~
@@ -127,7 +127,7 @@ Docker images used:
 * [transmission](https://hub.docker.com/r/linuxserver/transmission)
 * ~~[home assistant](https://hub.docker.com/r/homeassistant/home-assistant)~~
 * [certbot](https://hub.docker.com/r/certbot/certbot)
-<!-- * [komga](https://hub.docker.com/r/gotson/komga) -->
+* [komga](https://hub.docker.com/r/gotson/komga)
 * [ollama](https://hub.docker.com/r/ollama/ollama)
 * [alpine v3.23](https://hub.docker.com/_/alpine)
 * ~~[minecraft](https://github.com/itzg/docker-minecraft-server?tab=readme-ov-file)~~
