@@ -584,6 +584,12 @@ volumes:
       type: bind
       o: bind
       device: "${PWD}/system/homeassistant"
+  komga:
+    driver: local
+    driver_opts:
+      type: bind
+      o: bind
+      device: "${PWD}/system/komga"
   comics: 
     driver: local
     driver_opts:
